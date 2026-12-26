@@ -20,7 +20,10 @@ test("/lyrics parses Genius HTML and respects Discord's size limit", async (t) =
   t.mock.method(request.constructor.prototype, "get", async (path) => {
     calls.push(path);
     if (path === "/search?q=fixture") {
-      const result = { url: "https://example.invalid/song", primary_artist: {} };
+      const result = {
+        url: "https://example.invalid/song",
+        primary_artist: {},
+      };
       return JSON.stringify({ response: { hits: [{ type: "song", result }] } });
     }
     return html;
@@ -39,7 +42,10 @@ test("/lyrics parses Genius HTML and respects Discord's size limit", async (t) =
       reply: async (message) => replies.push(message),
       editReply: async (message) => replies.push(message),
     });
-    assert.deepEqual(calls.splice(0), ["/search?q=fixture", "https://example.invalid/song"]);
+    assert.deepEqual(calls.splice(0), [
+      "/search?q=fixture",
+      "https://example.invalid/song",
+    ]);
     assert.equal(replies[0].ephemeral, true);
     assert.equal(replies[1].embeds[0].data.description, expected);
   }
