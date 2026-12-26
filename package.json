@@ -4,12 +4,12 @@
   "description": "Music bot recreation",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --test test/lyrics.test.js test/native.test.js"
   },
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@discordjs/opus": "^0.9.0",
+    "@discordjs/opus": "^0.11.0",
     "@discordjs/voice": "^0.16.0",
     "@distube/soundcloud": "^1.3.3",
     "@distube/spotify": "^1.5.1",
@@ -19,7 +19,7 @@
     "ascii-table": "^0.0.9",
     "axios": "^1.5.1",
     "base32-encode": "^2.0.0",
-    "better-sqlite3": "^8.5.1",
+    "better-sqlite3": "^12.11.1",
     "colors": "^1.4.0",
     "discord": "^0.8.2",
     "discord.js": "^14.13.0",
@@ -38,5 +38,10 @@
   "keywords": [],
   "devDependencies": {
     "electron-rebuild": "^3.2.9"
+  },
+  "overrides": {
+    "genius-lyrics": {
+      "node-html-parser": "9.0.23"
+    }
   }
 }

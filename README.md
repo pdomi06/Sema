@@ -15,12 +15,16 @@ This project is a Discord bot with several features, including system logging, m
 
 ## 🛠️ Installation
 
+Use Node.js 24 LTS (or Node.js 22.12+) with npm. Native Opus requires Node.js 22+ and the parser needs synchronous ES module support. The npm override under `genius-lyrics` pins `node-html-parser` to 9.0.23 so `/lyrics` uses a patched `domutils`. Keep it until Genius supports the updated parser directly.
+
+After installing dependencies, run `npm test` to check `/lyrics` offline without credentials.
+
 **Before you begin:**
 
 This guide does not cover setting up MongoDB, obtaining your Discord token, or generating your Genius API key. Ensure you have these ready before proceeding. If any of these values are missing or incorrect in your `.env` file, the bot might not start or function properly.
 
 1. Clone the repository
-2. Install the dependencies with `npm install`
+2. Run `npm ci` to install the locked dependencies and native modules for your platform
 3. Create a `.env` file with your values:
 
 ```
