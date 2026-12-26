@@ -15,6 +15,10 @@ This project is a Discord bot with several features, including system logging, m
 
 ## 🛠️ Installation
 
+Use Node.js 20.19+ with synchronous ES module support (Node 22.12+ on the 22.x line). The npm override under `genius-lyrics` pins `node-html-parser` to 9.0.23 so `/lyrics` uses a patched `domutils`. Keep it until Genius supports the updated parser directly.
+
+After installing dependencies, run `npm test` to check `/lyrics` offline without credentials.
+
 **Before you begin:**
 
 This guide does not cover setting up MongoDB, obtaining your Discord token, or generating your Genius API key. Ensure you have these ready before proceeding. If any of these values are missing or incorrect in your `.env` file, the bot might not start or function properly.
