@@ -1,1 +1,4 @@
 .env
+/node_modules/@discordjs/opus/
+/node_modules/better-sqlite3/
+/node_modules/node-addon-api/
