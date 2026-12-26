@@ -38,5 +38,10 @@
   "keywords": [],
   "devDependencies": {
     "electron-rebuild": "^3.2.9"
+  },
+  "overrides": {
+    "genius-lyrics": {
+      "node-html-parser": "9.0.23"
+    }
   }
 }
